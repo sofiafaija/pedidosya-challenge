@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.vscode/
+.DS_Store
+
+# datos y salidas (no subir fuentes ni figuras generadas)
+data/raw/
+data/processed/
+reports/figures/
+
+.ipynb_checkpoints/
